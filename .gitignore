@@ -14,3 +14,4 @@ wheels/
 
 # Generated index (rebuild with build_index.py)
 data/index.json
+data/chroma_db/

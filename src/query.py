@@ -3,9 +3,9 @@ Pipeline de consultas.
 
 Pasos:
   1. Recibe la pregunta del usuario (--question o stdin)
-  2. Carga el índice persistido en data/index.json
+  2. Carga la colección ChromaDB desde data/chroma_db/
   3. Convierte la pregunta a embedding según EMBEDDING_PROVIDER
-  4. Realiza búsqueda k-NN por similitud coseno sobre los embeddings del índice
+  4. Realiza búsqueda k-NN por similitud coseno en ChromaDB
   5. Recupera los k chunks más relevantes
   6. Genera una respuesta con un LLM (gpt-4o-mini) usando los chunks como contexto
   7. Imprime en stdout JSON con: user_question, system_answer, chunks_related
@@ -20,7 +20,7 @@ import os
 import sys
 from pathlib import Path
 
-import numpy as np
+import chromadb
 from dotenv import load_dotenv
 from openai import OpenAI
 
@@ -30,7 +30,8 @@ from evaluator import evaluate_from_result
 load_dotenv()
 
 DATA_DIR = Path(__file__).parent.parent / "data"
-INDEX_PATH = DATA_DIR / "index.json"
+CHROMA_DIR = DATA_DIR / "chroma_db"
+COLLECTION_NAME = "faq_chunks"
 OUTPUTS_DIR = Path(__file__).parent.parent / "outputs"
 
 TOP_K = 5  # número de chunks recuperados por consulta
@@ -43,44 +44,26 @@ SYSTEM_PROMPT = (
 )
 
 
-def load_index(path: Path) -> tuple[list[str], np.ndarray]:
-    """Carga el índice desde disco y devuelve chunks y matriz de embeddings."""
-    if not path.exists():
+def load_collection(chroma_dir: Path, collection_name: str = COLLECTION_NAME):
+    """Abre la colección ChromaDB persistida en disco."""
+    if not chroma_dir.exists():
         raise FileNotFoundError(
-            f"Índice no encontrado: {path}\n"
-            "Ejecuta primero: uv run python src/build_index.py"
+            f"Base de datos vectorial no encontrada: {chroma_dir}\n"
+            "Ejecuta primero: python src/build_index.py"
         )
-    data = json.loads(path.read_text(encoding="utf-8"))
-    chunks: list[str] = data["chunks"]
-    embeddings = np.array(data["embeddings"], dtype=np.float32)
-    return chunks, embeddings
+    client = chromadb.PersistentClient(path=str(chroma_dir))
+    return client.get_collection(collection_name)
 
 
-def cosine_similarity(query_vec: np.ndarray, matrix: np.ndarray) -> np.ndarray:
+def retrieve_top_k(query_vec: list[float], collection, k: int = TOP_K) -> list[str]:
     """
-    Calcula la similitud coseno entre query_vec y cada fila de matrix.
+    Busca los k chunks más similares a la consulta en ChromaDB.
 
-    Método de búsqueda elegido: k-NN exacto por similitud coseno.
-    - Para el tamaño de este índice (20-100 chunks) la búsqueda exacta
-      es instantánea; no se justifica el overhead de índices ANN (HNSW, etc.).
-    - La similitud coseno es invariante a la magnitud del vector, lo que
-      la hace robusta cuando el largo de los chunks varía.
+    Método: k-NN con similitud coseno (configurado al crear la colección).
+    ChromaDB usa HNSW internamente, lo que escala bien a colecciones grandes.
     """
-    query_norm = query_vec / (np.linalg.norm(query_vec) + 1e-10)
-    matrix_norm = matrix / (np.linalg.norm(matrix, axis=1, keepdims=True) + 1e-10)
-    return matrix_norm @ query_norm
-
-
-def retrieve_top_k(
-    query_vec: np.ndarray,
-    chunks: list[str],
-    embeddings: np.ndarray,
-    k: int = TOP_K,
-) -> list[str]:
-    """Devuelve los k chunks con mayor similitud coseno a la consulta."""
-    scores = cosine_similarity(query_vec, embeddings)
-    top_indices = np.argsort(scores)[::-1][:k]
-    return [chunks[i] for i in top_indices]
+    results = collection.query(query_embeddings=[query_vec], n_results=k)
+    return results["documents"][0]
 
 
 def generate_answer(
@@ -106,10 +89,10 @@ def generate_answer(
 
 def run_query(question: str, embed, llm_client: OpenAI, llm_model: str) -> dict:
     """Ejecuta el pipeline completo y devuelve el dict de resultado."""
-    chunks, embeddings = load_index(INDEX_PATH)
+    collection = load_collection(CHROMA_DIR)
 
-    query_vec = np.array(embed([question])[0], dtype=np.float32)
-    related_chunks = retrieve_top_k(query_vec, chunks, embeddings)
+    query_vec = embed([question])[0]
+    related_chunks = retrieve_top_k(query_vec, collection)
     answer = generate_answer(question, related_chunks, llm_client, llm_model)
 
     return {

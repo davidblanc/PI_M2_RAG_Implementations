@@ -15,7 +15,7 @@ PI-M2/
 ├── outputs/
 │   └── sample_queries.json   # Ejemplos de consulta–respuesta
 ├── src/
-│   ├── build_index.py        # Pipeline de indexación
+│   ├── build_index.py        # Pipeline de indexación → ChromaDB
 │   ├── query.py              # Pipeline de consultas
 │   ├── embeddings.py         # Abstracción de proveedores de embeddings
 │   └── evaluator.py          # Agente evaluador de calidad RAG
@@ -133,11 +133,11 @@ Se utiliza **chunking por tamaño fijo** con `chunk_size=400` caracteres y `over
 
 **Justificación:** El documento FAQ contiene respuestas cortas y autocontenidas, lo que hace que un tamaño fijo sea adecuado y predecible. El overlap de 50 caracteres preserva el contexto entre chunks adyacentes, evitando que una respuesta quede cortada sin continuidad semántica.
 
-### Método de búsqueda vectorial: k-NN exacto por similitud coseno
+### Vector store: ChromaDB con k-NN por similitud coseno
 
-Se implementa **búsqueda k-NN exacta** calculando la similitud coseno entre el embedding de la consulta y todos los embeddings del índice, recuperando los `k=5` más similares.
+Los embeddings se persisten en **ChromaDB** (`data/chroma_db/`), una base de datos vectorial local. La búsqueda usa k-NN con métrica coseno sobre el índice HNSW interno de ChromaDB, recuperando los `k=5` chunks más similares.
 
-**Justificación:** Para un índice de 20–100 chunks, la búsqueda exacta es instantánea (< 1 ms) sin necesidad de índices aproximados (HNSW, IVF, etc.). La similitud coseno es invariante a la magnitud de los vectores, lo que la hace robusta cuando la longitud de los chunks varía.
+**Justificación:** ChromaDB ofrece persistencia real en disco, una API simple y búsqueda vectorial eficiente sin necesidad de servidor externo. La similitud coseno es invariante a la magnitud de los vectores, lo que la hace robusta cuando la longitud de los chunks varía.
 
 ### Proveedor de embeddings configurable
 
@@ -152,7 +152,8 @@ El sistema soporta dos proveedores intercambiables mediante `EMBEDDING_PROVIDER`
 | Paquete | Versión | Uso |
 |---------|---------|-----|
 | `openai` | 2.24.0 | LLM y embeddings OpenAI |
-| `numpy` | 2.4.2 | Cálculo de similitud coseno |
+| `chromadb` | — | Base de datos vectorial local |
+| `numpy` | 2.4.2 | Operaciones vectoriales |
 | `python-dotenv` | 1.2.2 | Carga de variables de entorno |
 | `sentence-transformers` | 5.2.3 | Embeddings locales |
 | `torch` | 2.10.0 | Backend de sentence-transformers |

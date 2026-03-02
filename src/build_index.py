@@ -5,12 +5,12 @@ Pasos:
   1. Carga data/faq_document.txt
   2. Divide el texto en chunks con superposición (chunking por tamaño fijo)
   3. Genera embeddings para cada chunk según EMBEDDING_PROVIDER
-  4. Guarda chunks + embeddings en data/index.json
+  4. Persiste chunks + embeddings en ChromaDB (data/chroma_db/)
 """
 
-import json
 from pathlib import Path
 
+import chromadb
 from dotenv import load_dotenv
 
 from embeddings import get_embedder
@@ -19,7 +19,8 @@ load_dotenv()
 
 DATA_DIR = Path(__file__).parent.parent / "data"
 DOCUMENT_PATH = DATA_DIR / "faq_document.txt"
-INDEX_PATH = DATA_DIR / "index.json"
+CHROMA_DIR = DATA_DIR / "chroma_db"
+COLLECTION_NAME = "faq_chunks"
 
 # Parámetros de chunking
 CHUNK_SIZE = 400   # caracteres por chunk
@@ -54,12 +55,35 @@ def chunk_text(text: str, chunk_size: int = CHUNK_SIZE, overlap: int = CHUNK_OVE
     return chunks
 
 
-def save_index(chunks: list[str], embeddings: list[list[float]], path: Path) -> None:
-    """Persiste el índice (chunks + embeddings) en un archivo JSON."""
-    path.parent.mkdir(parents=True, exist_ok=True)
-    index = {"chunks": chunks, "embeddings": embeddings}
-    path.write_text(json.dumps(index, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Índice guardado en: {path}")
+def save_to_chroma(
+    chunks: list[str],
+    embeddings: list[list[float]],
+    chroma_dir: Path,
+    collection_name: str = COLLECTION_NAME,
+) -> None:
+    """
+    Persiste chunks y embeddings en una colección ChromaDB local.
+
+    Usa métrica coseno para la búsqueda vectorial.
+    Si la colección ya existe, la elimina y la recrea (re-indexación limpia).
+    """
+    chroma_dir.mkdir(parents=True, exist_ok=True)
+    client = chromadb.PersistentClient(path=str(chroma_dir))
+
+    # Re-indexación limpia
+    existing = [c.name for c in client.list_collections()]
+    if collection_name in existing:
+        client.delete_collection(collection_name)
+
+    collection = client.create_collection(
+        name=collection_name,
+        metadata={"hnsw:space": "cosine"},  # similitud coseno
+    )
+
+    ids = [f"chunk_{i}" for i in range(len(chunks))]
+    collection.add(ids=ids, documents=chunks, embeddings=embeddings)
+    print(f"Colección '{collection_name}' guardada en: {chroma_dir}")
+    print(f"  {collection.count()} documentos indexados.")
 
 
 def main() -> None:
@@ -76,8 +100,8 @@ def main() -> None:
     print("Generando embeddings...")
     embeddings = embed(chunks)
 
-    save_index(chunks, embeddings, INDEX_PATH)
-    print(f"\nPipeline completado. {len(chunks)} chunks indexados.")
+    save_to_chroma(chunks, embeddings, CHROMA_DIR)
+    print(f"\nPipeline completado. {len(chunks)} chunks indexados en ChromaDB.")
 
 
 if __name__ == "__main__":
