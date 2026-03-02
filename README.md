@@ -1,6 +1,6 @@
-# PI-M2 — Sistema RAG para FAQ de UniDigital
+# PI-M2 — Sistema RAG para FAQ de HRCore
 
-Chatbot de soporte inteligente para el equipo de atención al cliente de UniDigital. El sistema responde preguntas frecuentes sobre políticas, funcionalidades y procedimientos consultando un documento FAQ interno, sin requerir búsquedas manuales ni intervención de agentes.
+Chatbot de soporte inteligente para el equipo de atención al cliente de HRCore, una plataforma HR SaaS. El sistema responde preguntas frecuentes sobre políticas, funcionalidades y procedimientos consultando un documento FAQ interno, sin requerir búsquedas manuales ni intervención de agentes.
 
 **Esto usa RAG (Retrieval-Augmented Generation)** porque primero recupera los fragmentos del documento más relevantes para la pregunta y luego los usa como contexto para que el LLM genere la respuesta. Esto permite que el modelo responda con información actualizada y específica del dominio sin necesidad de reentrenamiento, y hace el proceso auditable: cada respuesta incluye los chunks fuente que la respaldan.
 
@@ -11,7 +11,7 @@ Chatbot de soporte inteligente para el equipo de atención al cliente de UniDigi
 ```
 PI-M2/
 ├── data/
-│   └── faq_document.txt      # Documento fuente (FAQ UniDigital, ≥1000 palabras)
+│   └── faq_document.txt      # Documento fuente (FAQ HRCore, ~2200 palabras)
 ├── outputs/
 │   └── sample_queries.json   # Ejemplos de consulta–respuesta
 ├── src/
@@ -86,14 +86,14 @@ EMBEDDING_PROVIDER=sentence-transformers python src/build_index.py
 ### Paso 2 — Consultar el sistema
 
 ```bash
-python src/query.py --question "¿Cómo me registro en UniDigital?"
+python src/query.py --question "¿Cómo solicito vacaciones?"
 ```
 
 Ejemplo de salida:
 ```json
 {
-  "user_question": "¿Cómo me registro en UniDigital?",
-  "system_answer": "Para registrarte, ingresa a portal.unidigital.edu y haz clic en 'Nuevo usuario'...",
+  "user_question": "¿Cómo solicito vacaciones?",
+  "system_answer": "Desde tu portal, accede al módulo 'Tiempo y Ausencias' y selecciona 'Solicitar vacaciones'...",
   "chunks_related": ["...", "...", "..."]
 }
 ```
@@ -101,7 +101,7 @@ Ejemplo de salida:
 ### Paso 3 (opcional) — Evaluar la calidad de la respuesta
 
 ```bash
-python src/query.py --question "¿Cómo me registro?" --evaluate
+python src/query.py --question "¿Cómo solicito vacaciones?" --evaluate
 ```
 
 Agrega al JSON:
@@ -109,7 +109,7 @@ Agrega al JSON:
 {
   "evaluation": {
     "score": 9,
-    "reason": "Puntaje 9/10: Los chunks recuperados son altamente relevantes y cubren directamente el proceso de registro. La respuesta es fiel al contexto sin alucinaciones. La completitud es alta, aunque podría mencionar el límite de 24h del enlace de activación."
+    "reason": "Puntaje 9/10: Los chunks recuperados son altamente relevantes y cubren directamente el proceso de solicitud de vacaciones. La respuesta es fiel al contexto sin alucinaciones. La completitud es alta, cubriendo el flujo completo de solicitud y aprobación."
   }
 }
 ```

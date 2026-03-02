@@ -1,120 +1,136 @@
-PREGUNTAS FRECUENTES — PLATAFORMA UNIDIGITAL
-Versión 3.2 | Última actualización: febrero 2026
+PREGUNTAS FRECUENTES — PLATAFORMA HRCORE SAAS
+Versión 2.1 | Última actualización: febrero 2026
 
 =============================================================
-SECCIÓN 1: REGISTRO Y ACCESO A LA PLATAFORMA
+SECCIÓN 1: ACCESO Y CONFIGURACIÓN DE CUENTA
 =============================================================
 
-¿Cómo me registro en UniDigital por primera vez?
-Para registrarte, ingresa a portal.unidigital.edu y haz clic en "Nuevo usuario". Necesitarás tu número de matrícula institucional, tu correo electrónico personal y un documento de identidad vigente. El proceso tarda menos de cinco minutos. Recibirás un correo de confirmación con un enlace válido por 24 horas para activar tu cuenta.
+¿Cómo activo mi cuenta en HRCore?
+Recibirás un correo de invitación desde noreply@hrcore.io con el asunto "Activa tu cuenta". Haz clic en el enlace dentro de las 48 horas antes de que expire. Serás redirigido a una pantalla donde deberás crear tu contraseña (mínimo 8 caracteres, una mayúscula y un número). Si el enlace expiró, solicita uno nuevo desde la pantalla de login haciendo clic en "Reenviar invitación".
 
 ¿Qué hago si olvidé mi contraseña?
-En la pantalla de inicio de sesión, selecciona "¿Olvidaste tu contraseña?". Ingresa tu correo registrado y recibirás un enlace de restablecimiento. El enlace expira en 30 minutos por razones de seguridad. Si no recibes el correo en 5 minutos, revisa tu carpeta de spam o contacta al soporte técnico.
-
-¿Puedo usar mi cuenta en varios dispositivos al mismo tiempo?
-Sí. UniDigital permite hasta tres sesiones simultáneas en dispositivos distintos. Si superas ese límite, la sesión más antigua se cerrará automáticamente. Se recomienda cerrar sesión en dispositivos compartidos o públicos después de cada uso.
-
-¿Qué navegadores son compatibles con la plataforma?
-La plataforma es compatible con las dos últimas versiones de Google Chrome, Mozilla Firefox, Microsoft Edge y Safari. No se recomienda el uso de Internet Explorer. Para una experiencia óptima, mantén tu navegador actualizado y habilita JavaScript y las cookies de sesión.
+En la pantalla de inicio de sesión, haz clic en "¿Olvidaste tu contraseña?". Ingresa tu correo corporativo y recibirás un enlace de restablecimiento válido por 30 minutos. Si no recibes el correo en 5 minutos, revisa la carpeta de spam. Si el problema persiste, contacta a tu administrador de RRHH o escribe a soporte@hrcore.io.
 
 ¿Cómo activo la autenticación de dos factores (2FA)?
-Desde tu perfil, selecciona "Seguridad" y luego "Activar 2FA". Puedes usar una aplicación autenticadora (Google Authenticator, Authy) o recibir un SMS en tu número registrado. Una vez activado, necesitarás el código de verificación en cada inicio de sesión desde un dispositivo nuevo.
+Desde tu perfil, ve a "Seguridad" y selecciona "Activar 2FA". Puedes elegir entre una aplicación autenticadora (Google Authenticator, Microsoft Authenticator) o recibir un código por SMS. Una vez activado, se solicitará el código en cada inicio de sesión desde un dispositivo nuevo o no reconocido. Los administradores pueden hacer obligatorio el 2FA para toda la organización.
+
+¿Cuántos usuarios pueden acceder a HRCore simultáneamente?
+No hay límite de sesiones simultáneas. El acceso depende del plan contratado por tu empresa (número de licencias activas). Si ves el mensaje "Límite de licencias alcanzado", contacta al administrador de tu cuenta para gestionar las licencias disponibles.
+
+¿Qué navegadores son compatibles con HRCore?
+HRCore es compatible con las dos últimas versiones de Google Chrome, Mozilla Firefox, Microsoft Edge y Safari. Se recomienda Chrome para una experiencia óptima. JavaScript y las cookies de sesión deben estar habilitados. No se garantiza compatibilidad con Internet Explorer.
 
 =============================================================
-SECCIÓN 2: MATRÍCULA Y GESTIÓN DE CURSOS
+SECCIÓN 2: GESTIÓN DE EMPLEADOS
 =============================================================
 
-¿Cuándo y cómo puedo matricularme en mis cursos?
-El período de matrícula se abre el primer lunes de cada semestre y dura dos semanas. Accede al módulo "Matrícula" desde el menú principal, selecciona los cursos disponibles según tu plan de estudios y confirma tu selección. Recibirás un comprobante por correo. Una vez cerrado el período, no se aceptan cambios sin autorización del director de programa.
+¿Cómo doy de alta a un nuevo empleado?
+Desde el módulo "Empleados", haz clic en "Nuevo empleado". Completa los campos obligatorios: nombre completo, correo corporativo, cargo, departamento, fecha de ingreso y tipo de contrato. Una vez guardado, el sistema enviará automáticamente el correo de activación de cuenta al empleado. También puedes hacer altas masivas cargando un archivo CSV desde "Importar empleados".
 
-¿Puedo añadir o eliminar un curso después de matricularme?
-Sí, durante las primeras dos semanas del semestre puedes modificar tu matrícula sin penalización. Entre la tercera y cuarta semana, el retiro de un curso genera una nota de "Retiro Justificado" (RJ) en tu historial, que no afecta tu promedio. Después de la cuarta semana, el retiro requiere aprobación académica y puede registrarse como "Retiro No Justificado" (RNJ).
+¿Cómo edito la información de un empleado existente?
+Busca al empleado desde el módulo "Empleados" usando su nombre o número de legajo. Haz clic en su perfil y selecciona "Editar". Puedes modificar datos personales, cargo, departamento, salario y tipo de contrato. Los cambios quedan registrados en el historial de auditoría del perfil. Solo los administradores HR y los managers con permiso pueden editar esta información.
 
-¿Cuántos créditos puedo cursar por semestre?
-El mínimo es 12 créditos y el máximo es 22. Los estudiantes con promedio acumulado superior a 4.0 sobre 5.0 pueden solicitar una sobrecarga de hasta 24 créditos mediante formulario dirigido a la coordinación académica.
+¿Cómo proceso la baja de un empleado?
+Desde el perfil del empleado, selecciona "Gestionar baja" en el menú de acciones. Ingresa la fecha de baja efectiva, el motivo (renuncia, despido, jubilación, fin de contrato) y adjunta los documentos correspondientes. El sistema desactivará la cuenta del empleado en la fecha indicada, conservando su historial en el módulo "Empleados inactivos". La baja queda registrada para efectos de nómina y reportes.
 
-¿Dónde encuentro el syllabus de cada curso?
-El syllabus está disponible en la sección "Materiales" dentro de cada curso matriculado. El docente debe publicarlo durante la primera semana del semestre. Si no está disponible, puedes solicitarlo directamente al docente o reportarlo a tu coordinación.
+¿Cómo asigno un empleado a otro departamento o manager?
+Desde el perfil del empleado, edita el campo "Departamento" o "Manager directo" y guarda los cambios. El empleado recibirá una notificación automática del cambio. El historial de movimientos internos queda registrado en la sección "Historial laboral" del perfil.
 
-¿Cómo sé si hay cupos disponibles en un curso?
-En el módulo de matrícula, cada curso muestra en tiempo real el número de cupos disponibles. Los cupos se asignan por orden de llegada. Si un curso está lleno, puedes inscribirte en lista de espera; serás notificado automáticamente si se libera un cupo.
-
-=============================================================
-SECCIÓN 3: PAGOS Y FINANZAS
-=============================================================
-
-¿Qué métodos de pago acepta UniDigital?
-Aceptamos tarjetas de crédito y débito (Visa, Mastercard, American Express), transferencia bancaria, PSE y pago en efectivo en puntos aliados. Los pagos internacionales pueden realizarse mediante tarjeta de crédito o transferencia SWIFT. No se aceptan pagos en criptomonedas.
-
-¿Cómo descargo mi factura o recibo de pago?
-Ingresa al módulo "Finanzas" en tu portal estudiantil, selecciona el período correspondiente y haz clic en "Descargar factura". Las facturas están disponibles en formato PDF dentro de las 48 horas siguientes al pago. Para facturas electrónicas con validez tributaria, debes tener registrado tu número de identificación fiscal en tu perfil.
-
-¿Qué pasa si pago después de la fecha límite?
-Los pagos realizados después de la fecha límite generan un recargo del 2% mensual sobre el saldo pendiente. Tras 30 días de mora, el acceso a la plataforma académica puede ser restringido hasta regularizar el pago. Para casos de dificultad financiera, la institución ofrece planes de pago con el área de tesorería.
-
-¿Cómo solicito una beca o descuento?
-Las becas se solicitan a través del módulo "Bienestar Estudiantil" en la sección "Becas y Financiamiento". Debes adjuntar los documentos requeridos (certificado de ingresos, carta de motivación, historial académico) antes de la fecha límite publicada en el calendario institucional. Los resultados se notifican por correo en un plazo de 15 días hábiles.
-
-¿Puedo obtener un reembolso si me retiro de la institución?
-Los reembolsos aplican únicamente si el retiro se formaliza antes del décimo día hábil del semestre. El porcentaje reembolsable varía según la fecha: 100% antes del inicio, 75% en la primera semana, 50% en la segunda semana y 0% a partir de la tercera semana. El trámite debe iniciarse en la oficina de registro y finanzas.
+¿Cómo genero el organigrama de la empresa?
+Desde el módulo "Organización", selecciona "Organigrama". El sistema lo genera automáticamente en base a las relaciones manager-empleado registradas. Puedes exportarlo en PDF o PNG, filtrarlo por departamento y navegar de forma interactiva. Para que el organigrama sea preciso, asegúrate de que todos los empleados tengan asignado un manager directo en su perfil.
 
 =============================================================
-SECCIÓN 4: EVALUACIONES Y CALIFICACIONES
+SECCIÓN 3: NÓMINA Y PAGOS
 =============================================================
 
-¿Cómo funciona el sistema de calificaciones?
-La escala de calificación es de 0.0 a 5.0. La nota mínima aprobatoria por curso es 3.0. La nota final se calcula según los porcentajes definidos en el syllabus de cada curso (parciales, talleres, proyecto final, etc.). El promedio semestral y acumulado se actualiza automáticamente al cierre de cada período.
+¿Cuándo se procesa la nómina?
+El proceso de nómina se ejecuta según el ciclo configurado por tu empresa: mensual, quincenal o semanal. El administrador de nómina debe aprobar el cierre del período desde el módulo "Nómina" antes de la fecha límite. Las nóminas aprobadas se transfieren al banco dentro de las 24 a 48 horas hábiles siguientes. Recibirás una notificación cuando tu pago esté acreditado.
 
-¿Dónde veo mis notas?
-Tus notas se publican en el módulo "Calificaciones" de cada curso, en la sección "Mis Notas" del portal. Los docentes tienen un plazo de 72 horas tras la entrega de una actividad para registrar la calificación. Si supera ese plazo, puedes reportarlo a la coordinación académica.
+¿Cómo descargo mi recibo de sueldo?
+Desde tu portal de empleado, accede al módulo "Mis documentos" y selecciona "Recibos de sueldo". Elige el período correspondiente y haz clic en "Descargar PDF". Los recibos están disponibles desde el día en que se acredita el pago. Si necesitas recibos de períodos anteriores al inicio en HRCore, contacta a tu área de RRHH.
 
-¿Cómo solicito revisión de una nota?
-Tienes un plazo de 5 días hábiles desde la publicación de la nota para solicitar revisión. Ingresa al módulo "Evaluaciones", selecciona la actividad y haz clic en "Solicitar revisión", describiendo tu argumento. El docente debe responder en 3 días hábiles. Si no estás conforme con la respuesta, puedes escalar al comité académico.
+¿Qué hago si hay un error en mi liquidación de sueldo?
+Contacta a tu responsable de RRHH indicando el período afectado y el detalle del error (monto incorrecto, concepto faltante, deducción errónea). El área de nómina tiene un plazo de 5 días hábiles para revisar y emitir una corrección. Si el error implica un pago en defecto, se realizará un pago complementario en el próximo ciclo o de forma extraordinaria según la política de la empresa.
 
-¿Qué ocurre si repruebo un curso?
-Si repruebas un curso obligatorio, deberás repetirlo el próximo semestre en que esté disponible. Ambas calificaciones quedan en tu historial, pero solo la última cuenta para el promedio. Si repruebas el mismo curso dos veces, deberás solicitar un aval académico especial para cursarlo por tercera vez.
+¿Cómo se calculan las deducciones y aportes en la nómina?
+HRCore aplica automáticamente las deducciones legales configuradas para el país de operación (impuesto a las ganancias, aportes previsionales, obra social, etc.). También se aplican las deducciones adicionales configuradas por la empresa (seguro de vida, cuota sindical, etc.). El detalle completo de conceptos se puede ver en cada recibo de sueldo. Para modificar las deducciones particulares de un empleado, el administrador debe ingresar al perfil del empleado en el módulo "Nómina".
 
-¿Cómo se calcula el promedio para grado de honor?
-Se otorga mención de honor a los egresados con promedio acumulado igual o superior a 4.5, sin ningún curso reprobado durante su carrera y sin sanciones disciplinarias. La mención se registra en el diploma y en el certificado de notas oficial.
-
-=============================================================
-SECCIÓN 5: SOPORTE TÉCNICO
-=============================================================
-
-¿Cómo contacto al soporte técnico?
-Puedes contactar al equipo de soporte a través del chat en vivo disponible de lunes a viernes de 7:00 a 22:00 y sábados de 8:00 a 14:00. También puedes enviar un ticket desde el módulo "Ayuda" o escribir a soporte@unidigital.edu. El tiempo promedio de respuesta es de 4 horas en días hábiles.
-
-¿Qué hago si la plataforma no carga correctamente?
-Primero, borra el caché y las cookies de tu navegador (Ctrl+Shift+Delete en la mayoría de navegadores). Luego intenta acceder desde una ventana de incógnito. Si el problema persiste, prueba desde otro navegador o dispositivo. Consulta la página de estado del sistema en status.unidigital.edu para verificar si hay mantenimientos en curso.
-
-¿Puedo acceder a UniDigital desde la aplicación móvil?
-Sí. La app "UniDigital Mobile" está disponible para Android (versión 8.0 o superior) e iOS (versión 13 o superior). Permite consultar calificaciones, acceder a materiales, recibir notificaciones y participar en foros. Algunas funciones avanzadas, como presentar exámenes o subir archivos grandes, se recomiendan desde el navegador de escritorio.
-
-¿Qué hago si no puedo ingresar a un examen virtual a tiempo?
-Si experimentas problemas técnicos durante un examen programado, toma capturas de pantalla como evidencia, contacta al soporte técnico inmediatamente por chat y notifica al docente por correo. La institución tiene un protocolo de contingencia que permite reprogramar el examen si se comprueba falla técnica del sistema.
+¿Cómo cargo horas extras o bonificaciones?
+Desde el módulo "Nómina", sección "Novedades del período", el administrador puede cargar conceptos variables como horas extras, bonificaciones, comisiones o descuentos. Estas novedades deben registrarse antes del cierre del período de nómina. Los empleados también pueden ver los conceptos variables aplicados en el detalle de su recibo de sueldo.
 
 =============================================================
-SECCIÓN 6: SEGURIDAD Y PRIVACIDAD
+SECCIÓN 4: VACACIONES Y AUSENCIAS
 =============================================================
 
-¿Cómo protege UniDigital mis datos personales?
-UniDigital cumple con la normativa vigente de protección de datos personales. Tus datos se almacenan en servidores cifrados con AES-256, ubicados en centros de datos certificados. No compartimos tu información con terceros sin tu consentimiento expreso, salvo requerimiento legal. Puedes consultar nuestra política de privacidad completa en el portal institucional.
+¿Cómo solicito días de vacaciones?
+Desde tu portal, accede al módulo "Tiempo y Ausencias" y selecciona "Solicitar vacaciones". Elige las fechas de inicio y fin, agrega un comentario opcional y envía la solicitud. Tu manager directo recibirá una notificación para aprobarla o rechazarla. Puedes ver el estado de tu solicitud en tiempo real desde la misma sección.
 
-¿Puedo solicitar la eliminación de mis datos?
-Sí. Puedes ejercer tu derecho al olvido enviando una solicitud formal a privacidad@unidigital.edu con tu número de identificación y los datos que deseas eliminar. La institución tiene 15 días hábiles para responder. Ten en cuenta que algunos datos académicos deben conservarse por obligación legal durante un mínimo de 5 años.
+¿Cuántos días de vacaciones me corresponden?
+El saldo de vacaciones disponible se muestra en la sección "Mi saldo" dentro del módulo "Tiempo y Ausencias". El cálculo se realiza según la política de vacaciones configurada por tu empresa (días por año trabajado, días proporcionales al ingreso, etc.) y la legislación laboral del país. Si consideras que el saldo es incorrecto, contacta a RRHH.
 
-¿Qué información recopila la plataforma sobre mi actividad?
-La plataforma registra el tiempo de conexión, los recursos consultados, la participación en foros y los intentos de evaluación. Esta información se usa exclusivamente para fines académicos y de mejora del servicio, como detectar dificultades en el aprendizaje o mejorar la experiencia de usuario.
+¿Quién aprueba mis solicitudes de ausencia?
+Las solicitudes son aprobadas por tu manager directo. Si tu manager no responde en el plazo configurado (generalmente 3 días hábiles), la solicitud puede escalarse automáticamente al manager de nivel superior o al administrador de RRHH, según la configuración de tu empresa. Recibirás un correo con la decisión final.
+
+¿Cómo registro una ausencia por enfermedad?
+Desde el módulo "Tiempo y Ausencias", selecciona "Registrar ausencia" y elige el tipo "Enfermedad". Indica los días afectados y adjunta el certificado médico si tu empresa lo requiere. El sistema descuenta los días del saldo correspondiente según la política configurada. Informa también a tu manager directamente para que pueda reorganizar el trabajo del equipo.
+
+¿Puedo ver el calendario de ausencias de mi equipo?
+Sí. Los managers tienen acceso al "Calendario de equipo" dentro del módulo "Tiempo y Ausencias", donde pueden ver las vacaciones y ausencias programadas de todos sus reportes directos. Esto facilita la planificación y evita conflictos de cobertura. Los empleados solo ven su propio calendario, a menos que el administrador habilite la vista compartida.
 
 =============================================================
-SECCIÓN 7: CERTIFICADOS Y DOCUMENTOS
+SECCIÓN 5: RECLUTAMIENTO Y ONBOARDING
 =============================================================
 
-¿Cómo solicito un certificado de estudios?
-Desde el módulo "Documentos", selecciona "Solicitar certificado" y elige el tipo: estudios, notas, paz y salvo o constancia de matrícula. Los certificados digitales con firma electrónica se generan en menos de 24 horas. Los certificados físicos con sello institucional toman entre 3 y 5 días hábiles y pueden ser enviados a domicilio con costo adicional.
+¿Cómo publico una oferta de trabajo desde HRCore?
+Desde el módulo "Reclutamiento", haz clic en "Nueva posición". Completa el título del puesto, descripción, requisitos, departamento responsable y fecha límite de postulación. Puedes publicar la oferta directamente en el portal de empleos de tu empresa y sincronizarla con portales externos (LinkedIn, Indeed) si tienes la integración activa. La oferta queda visible para los candidatos una vez que la aprueba el administrador de RRHH.
 
-¿Los certificados digitales son válidos ante entidades externas?
-Sí. Nuestros certificados digitales incluyen un código QR y un sello de autenticidad verificable en línea en verificar.unidigital.edu. Son reconocidos por la mayoría de instituciones gubernamentales, empresas y universidades del país. Para usos internacionales, recomendamos solicitar el certificado con apostilla.
+¿Cómo hago seguimiento de los candidatos?
+En el módulo "Reclutamiento", cada posición tiene un pipeline con etapas personalizables (postulación recibida, revisión de CV, entrevista inicial, entrevista técnica, oferta, contratado, descartado). Puedes arrastrar candidatos entre etapas, agregar notas, adjuntar evaluaciones y registrar el historial de entrevistas. Los reclutadores asignados a la posición reciben notificaciones de cada movimiento.
 
-¿Cómo solicito el diploma de grado?
-El diploma se genera automáticamente una vez que el comité de grado aprueba tu expediente y confirma el cumplimiento de todos los requisitos (créditos, paz y salvo financiero, entrega de trabajo de grado). Recibirás una notificación por correo con la fecha de ceremonia o la instrucción para retiro en ventanilla.
+¿Cómo inicio el proceso de onboarding de un nuevo empleado?
+Una vez marcado un candidato como "Contratado", el sistema puede iniciar automáticamente el flujo de onboarding si está configurado. Desde el módulo "Onboarding", asigna las tareas correspondientes al nuevo empleado (completar datos personales, firma de contrato, entrega de equipos, capacitaciones iniciales). El empleado recibirá un correo con acceso a su checklist de onboarding desde el primer día.
+
+¿Cómo firmo digitalmente mi contrato de trabajo?
+Recibirás un correo con el enlace para firmar tu contrato electrónicamente. Al ingresar, podrás leer el documento completo y firmarlo con tu firma electrónica. Una vez firmado por ambas partes (empleado y empresa), recibirás una copia en PDF en tu correo y quedará disponible en tu módulo "Mis documentos". HRCore utiliza firmas electrónicas con validez legal.
+
+=============================================================
+SECCIÓN 6: PERMISOS Y ROLES
+=============================================================
+
+¿Cuáles son los roles disponibles en HRCore?
+HRCore tiene cuatro roles principales: Administrador (acceso total a configuración, nómina y datos), Gerente RRHH (gestión de empleados, nómina y reportes), Manager (gestión de su equipo directo, aprobación de ausencias) y Empleado (acceso a su propio perfil, recibos, solicitudes de ausencia). Los administradores pueden crear roles personalizados con permisos específicos según las necesidades de la empresa.
+
+¿Cómo asigno o cambio el rol de un usuario?
+Desde el módulo "Administración", sección "Usuarios y permisos", busca al empleado y edita su rol desde el desplegable. Los cambios de rol se aplican de forma inmediata. Si necesitas crear un rol personalizado, ve a "Configurar roles" y define los módulos y acciones permitidos. Solo los administradores pueden gestionar roles y permisos.
+
+¿Cómo restrinjo el acceso de un manager a ciertos datos?
+Desde "Configurar roles", puedes crear un rol de manager con restricciones específicas (por ejemplo, sin acceso a datos salariales o sin capacidad de modificar contratos). Asigna ese rol personalizado al manager en cuestión. También puedes habilitar el acceso solo a los empleados de un departamento específico usando los filtros de "Alcance de datos" en la configuración del rol.
+
+=============================================================
+SECCIÓN 7: REPORTES Y ANALÍTICA
+=============================================================
+
+¿Qué reportes están disponibles en HRCore?
+HRCore incluye reportes prediseñados en el módulo "Reportes": headcount por departamento, rotación de personal, ausentismo, costo de nómina, distribución salarial, tiempo promedio de contratación y performance de reclutamiento. Todos los reportes pueden filtrarse por período, departamento o tipo de empleado y exportarse en Excel o PDF.
+
+¿Cómo creo un reporte personalizado?
+Desde el módulo "Reportes", selecciona "Nuevo reporte personalizado". Elige las dimensiones (campos a mostrar) y las métricas (valores a calcular). Puedes agregar filtros, agrupar por categorías y definir el rango de fechas. Los reportes personalizados se pueden guardar para reutilizarlos y programarlos para envío automático por correo en la frecuencia que elijas.
+
+¿Cómo exporto datos para presentarlos a la dirección?
+Cualquier reporte puede exportarse desde el ícono de descarga en la esquina superior derecha. Los formatos disponibles son Excel (.xlsx), CSV y PDF. Para presentaciones ejecutivas, el módulo "Dashboard" ofrece visualizaciones gráficas del estado general de la organización que pueden exportarse como imagen o compartirse con un enlace de solo lectura.
+
+=============================================================
+SECCIÓN 8: SOPORTE TÉCNICO E INTEGRACIONES
+=============================================================
+
+¿Cómo contacto al soporte de HRCore?
+Puedes abrir un ticket desde el módulo "Ayuda" dentro de la plataforma, escribir al chat en vivo disponible de lunes a viernes de 8:00 a 20:00 hs, o enviar un correo a soporte@hrcore.io. El tiempo promedio de primera respuesta es de 2 horas en días hábiles. Para incidentes críticos que afecten la nómina, usa el canal de urgencias disponible las 24 horas.
+
+¿Con qué sistemas se integra HRCore?
+HRCore tiene integraciones nativas con: Google Workspace, Microsoft 365 (para SSO y calendario), Slack y Teams (para notificaciones), sistemas de contabilidad como SAP y QuickBooks, y portales de empleo como LinkedIn y Indeed. Para integraciones personalizadas, HRCore ofrece una API REST con documentación disponible en developers.hrcore.io.
+
+¿Qué hago si la plataforma no carga o muestra un error?
+Primero, borra el caché y cookies del navegador (Ctrl+Shift+Delete) y recarga la página. Si el error persiste, intenta desde otro navegador o en modo incógnito. Consulta el estado del servicio en status.hrcore.io para verificar si hay incidentes activos. Si el problema es solo en tu cuenta, contacta al soporte técnico con una captura de pantalla del error y el mensaje exacto que aparece.
+
+¿Cómo configuro el SSO (Single Sign-On) con Google o Microsoft?
+El SSO se configura desde el módulo "Administración", sección "Seguridad e integraciones". Selecciona el proveedor de identidad (Google Workspace o Azure AD / Microsoft 365), sigue el asistente de configuración e ingresa las credenciales de tu cuenta de administrador del proveedor. Una vez activado, los empleados podrán iniciar sesión en HRCore con su cuenta corporativa sin necesidad de contraseña adicional. Solo los administradores pueden activar o desactivar el SSO.
