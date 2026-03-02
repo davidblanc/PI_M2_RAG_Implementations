@@ -25,6 +25,7 @@ from dotenv import load_dotenv
 from openai import OpenAI
 
 from embeddings import get_embedder
+from evaluator import evaluate_from_result
 
 load_dotenv()
 
@@ -126,6 +127,11 @@ def main() -> None:
         action="store_true",
         help="Guarda el resultado en outputs/sample_queries.json (modo acumulativo).",
     )
+    parser.add_argument(
+        "--evaluate",
+        action="store_true",
+        help="Ejecuta el agente evaluador y agrega 'evaluation' al JSON de salida.",
+    )
     args = parser.parse_args()
 
     # El LLM de generación siempre requiere OpenAI
@@ -149,6 +155,10 @@ def main() -> None:
 
     print(f"Procesando: {question!r}", file=sys.stderr)
     result = run_query(question, embed, llm_client, llm_model)
+
+    if args.evaluate:
+        print("Evaluando respuesta...", file=sys.stderr)
+        result["evaluation"] = evaluate_from_result(result, llm_client, llm_model)
 
     output_json = json.dumps(result, ensure_ascii=False, indent=2)
     print(output_json)
