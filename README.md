@@ -1,6 +1,8 @@
 # PI-M2 — Sistema RAG para FAQ de UniDigital
 
-Pipeline de Recuperación-Augmentada-Generación (RAG) que responde preguntas sobre el documento de Preguntas Frecuentes de la plataforma UniDigital.
+Chatbot de soporte inteligente para el equipo de atención al cliente de UniDigital. El sistema responde preguntas frecuentes sobre políticas, funcionalidades y procedimientos consultando un documento FAQ interno, sin requerir búsquedas manuales ni intervención de agentes.
+
+**Esto usa RAG (Retrieval-Augmented Generation)** porque primero recupera los fragmentos del documento más relevantes para la pregunta y luego los usa como contexto para que el LLM genere la respuesta. Esto permite que el modelo responda con información actualizada y específica del dominio sin necesidad de reentrenamiento, y hace el proceso auditable: cada respuesta incluye los chunks fuente que la respaldan.
 
 ---
 
@@ -9,15 +11,17 @@ Pipeline de Recuperación-Augmentada-Generación (RAG) que responde preguntas so
 ```
 PI-M2/
 ├── data/
-│   ├── faq_document.txt      # Documento fuente (FAQ UniDigital)
-│   └── index.json            # Índice generado (chunks + embeddings)
+│   └── faq_document.txt      # Documento fuente (FAQ UniDigital, ≥1000 palabras)
 ├── outputs/
 │   └── sample_queries.json   # Ejemplos de consulta–respuesta
 ├── src/
 │   ├── build_index.py        # Pipeline de indexación
-│   └── query.py              # Pipeline de consultas
+│   ├── query.py              # Pipeline de consultas
+│   ├── embeddings.py         # Abstracción de proveedores de embeddings
+│   └── evaluator.py          # Agente evaluador de calidad RAG
 ├── .env.example              # Plantilla de variables de entorno
-├── pyproject.toml            # Dependencias del proyecto
+├── requirements.txt          # Dependencias con versiones fijas
+├── pyproject.toml            # Configuración del proyecto (uv)
 └── README.md
 ```
 
@@ -26,8 +30,7 @@ PI-M2/
 ## Requisitos
 
 - Python 3.11+
-- [`uv`](https://github.com/astral-sh/uv) como gestor de paquetes
-- Clave de API de OpenAI
+- Clave de API de OpenAI (para LLM; los embeddings pueden ser locales)
 
 ---
 
@@ -35,6 +38,12 @@ PI-M2/
 
 ### 1. Instalar dependencias
 
+Con `pip`:
+```bash
+pip install -r requirements.txt
+```
+
+Con `uv` (recomendado):
 ```bash
 uv sync
 ```
@@ -45,11 +54,13 @@ uv sync
 cp .env.example .env
 ```
 
-Edita `.env` y reemplaza `your-key-here` con tu clave de OpenAI:
+Edita `.env` con tu clave de OpenAI:
 
 ```
 OPENAI_API_KEY=sk-...
-EMBEDDING_MODEL=text-embedding-3-small
+EMBEDDING_PROVIDER=openai          # o "sentence-transformers" (local, sin costo)
+OPENAI_EMBEDDING_MODEL=text-embedding-3-small
+ST_EMBEDDING_MODEL=paraphrase-multilingual-MiniLM-L12-v2
 LLM_MODEL=gpt-4o-mini
 ```
 
@@ -62,84 +73,88 @@ LLM_MODEL=gpt-4o-mini
 Carga el documento FAQ, lo divide en chunks y genera embeddings. El índice se guarda en `data/index.json`.
 
 ```bash
+python src/build_index.py
+# o con uv:
 uv run python src/build_index.py
 ```
 
-Salida esperada:
-```
-Cargando documento: data/faq_document.txt
-  8432 caracteres | ~1200 palabras
-Texto dividido en 24 chunks (tamaño=400, overlap=50)
-Generando embeddings con OpenAI...
-  [1/24] Generando embedding...
-  ...
-Índice guardado en: data/index.json
-
-Pipeline completado. 24 chunks indexados.
+Para usar embeddings **locales y gratuitos** (sentence-transformers):
+```bash
+EMBEDDING_PROVIDER=sentence-transformers python src/build_index.py
 ```
 
 ### Paso 2 — Consultar el sistema
 
 ```bash
-uv run python src/query.py --question "¿Cómo me registro en UniDigital?"
+python src/query.py --question "¿Cómo me registro en UniDigital?"
 ```
 
-Ejemplo de salida JSON:
+Ejemplo de salida:
 ```json
 {
   "user_question": "¿Cómo me registro en UniDigital?",
-  "system_answer": "Para registrarte, ingresa a portal.unidigital.edu...",
+  "system_answer": "Para registrarte, ingresa a portal.unidigital.edu y haz clic en 'Nuevo usuario'...",
   "chunks_related": ["...", "...", "..."]
 }
 ```
 
-También puedes usarlo en modo interactivo:
+### Paso 3 (opcional) — Evaluar la calidad de la respuesta
+
 ```bash
-uv run python src/query.py
+python src/query.py --question "¿Cómo me registro?" --evaluate
 ```
 
-Para guardar el resultado acumulativamente en `outputs/sample_queries.json`:
+Agrega al JSON:
+```json
+{
+  "evaluation": {
+    "score": 9,
+    "reason": "Puntaje 9/10: Los chunks recuperados son altamente relevantes y cubren directamente el proceso de registro. La respuesta es fiel al contexto sin alucinaciones. La completitud es alta, aunque podría mencionar el límite de 24h del enlace de activación."
+  }
+}
+```
+
+También puedes guardar resultados acumulativamente:
 ```bash
-uv run python src/query.py --question "Tu pregunta" --save
+python src/query.py --question "Tu pregunta" --save --evaluate
 ```
 
 ---
 
 ## Decisiones técnicas
 
+### ¿Por qué RAG?
+
+Este sistema usa RAG porque separa el conocimiento (el documento FAQ) de la capacidad de razonamiento del LLM. En lugar de depender de lo que el modelo "recuerda" de su entrenamiento, primero recupera los fragmentos exactos del documento relevantes para la pregunta y luego los inyecta como contexto en el prompt. Esto garantiza que las respuestas sean precisas, atribuibles a fuentes concretas y fácilmente actualizables sin reentrenar el modelo.
+
 ### Estrategia de chunking: tamaño fijo con superposición
 
 Se utiliza **chunking por tamaño fijo** con `chunk_size=400` caracteres y `overlap=50` caracteres.
 
-**Justificación:**
-- El documento FAQ contiene respuestas cortas y autocontenidas, por lo que un tamaño fijo es adecuado.
-- El overlap de 50 caracteres preserva el contexto entre chunks adyacentes, evitando que una respuesta quede cortada sin continuidad.
-- Produce consistentemente 20+ chunks para el documento fuente, cumpliendo el requisito mínimo.
-- Es simple, predecible y fácil de ajustar.
+**Justificación:** El documento FAQ contiene respuestas cortas y autocontenidas, lo que hace que un tamaño fijo sea adecuado y predecible. El overlap de 50 caracteres preserva el contexto entre chunks adyacentes, evitando que una respuesta quede cortada sin continuidad semántica.
 
 ### Método de búsqueda vectorial: k-NN exacto por similitud coseno
 
 Se implementa **búsqueda k-NN exacta** calculando la similitud coseno entre el embedding de la consulta y todos los embeddings del índice, recuperando los `k=5` más similares.
 
-**Justificación:**
-- Para un índice de 20–100 chunks, la búsqueda exacta es instantánea (< 1 ms) sin necesidad de índices aproximados (HNSW, IVF, etc.).
-- La similitud coseno es invariante a la magnitud de los vectores, lo que la hace robusta cuando la longitud de los chunks varía.
-- No requiere dependencias adicionales (se implementa con NumPy).
+**Justificación:** Para un índice de 20–100 chunks, la búsqueda exacta es instantánea (< 1 ms) sin necesidad de índices aproximados (HNSW, IVF, etc.). La similitud coseno es invariante a la magnitud de los vectores, lo que la hace robusta cuando la longitud de los chunks varía.
 
-### Modelo de embeddings: `text-embedding-3-small`
+### Proveedor de embeddings configurable
 
-Relación calidad/costo óptima para texto en español. Produce vectores de 1536 dimensiones.
-
-### Modelo de generación: `gpt-4o-mini`
-
-Suficientemente capaz para respuestas de soporte técnico, con latencia y costo reducidos respecto a modelos más grandes.
+El sistema soporta dos proveedores intercambiables mediante `EMBEDDING_PROVIDER`:
+- `openai` — `text-embedding-3-small` (1536 dims, requiere API key)
+- `sentence-transformers` — `paraphrase-multilingual-MiniLM-L12-v2` (384 dims, local, soporta español, sin costo)
 
 ---
 
-## Dependencias
+## Dependencias principales
 
-| Paquete | Uso |
-|---------|-----|
-| `openai` | Embeddings y generación de respuestas |
-| `numpy` | Cálculo de similitud coseno |
-| `python-dotenv` | Carga de variables de entorno |
+| Paquete | Versión | Uso |
+|---------|---------|-----|
+| `openai` | 2.24.0 | LLM y embeddings OpenAI |
+| `numpy` | 2.4.2 | Cálculo de similitud coseno |
+| `python-dotenv` | 1.2.2 | Carga de variables de entorno |
+| `sentence-transformers` | 5.2.3 | Embeddings locales |
+| `torch` | 2.10.0 | Backend de sentence-transformers |
+
+Lista completa en `requirements.txt`.
