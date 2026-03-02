@@ -1,13 +1,13 @@
 [project]
 name = "pi-m2"
 version = "0.1.0"
-description = "Add your description here"
+description = "Proyecto Integrador Modulo 2 de Henry IA Engineering"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    "chromadb>=1.5.2",
-    "numpy>=2.4.2",
-    "openai>=2.24.0",
-    "python-dotenv>=1.2.2",
-    "sentence-transformers>=5.2.3",
+  "chromadb>=1.5.2",
+  "numpy>=2.4.2",
+  "openai>=2.24.0",
+  "python-dotenv>=1.2.2",
+  "sentence-transformers>=5.2.3",
 ]
