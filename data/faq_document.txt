@@ -1,0 +1,120 @@
+PREGUNTAS FRECUENTES — PLATAFORMA UNIDIGITAL
+Versión 3.2 | Última actualización: febrero 2026
+
+=============================================================
+SECCIÓN 1: REGISTRO Y ACCESO A LA PLATAFORMA
+=============================================================
+
+¿Cómo me registro en UniDigital por primera vez?
+Para registrarte, ingresa a portal.unidigital.edu y haz clic en "Nuevo usuario". Necesitarás tu número de matrícula institucional, tu correo electrónico personal y un documento de identidad vigente. El proceso tarda menos de cinco minutos. Recibirás un correo de confirmación con un enlace válido por 24 horas para activar tu cuenta.
+
+¿Qué hago si olvidé mi contraseña?
+En la pantalla de inicio de sesión, selecciona "¿Olvidaste tu contraseña?". Ingresa tu correo registrado y recibirás un enlace de restablecimiento. El enlace expira en 30 minutos por razones de seguridad. Si no recibes el correo en 5 minutos, revisa tu carpeta de spam o contacta al soporte técnico.
+
+¿Puedo usar mi cuenta en varios dispositivos al mismo tiempo?
+Sí. UniDigital permite hasta tres sesiones simultáneas en dispositivos distintos. Si superas ese límite, la sesión más antigua se cerrará automáticamente. Se recomienda cerrar sesión en dispositivos compartidos o públicos después de cada uso.
+
+¿Qué navegadores son compatibles con la plataforma?
+La plataforma es compatible con las dos últimas versiones de Google Chrome, Mozilla Firefox, Microsoft Edge y Safari. No se recomienda el uso de Internet Explorer. Para una experiencia óptima, mantén tu navegador actualizado y habilita JavaScript y las cookies de sesión.
+
+¿Cómo activo la autenticación de dos factores (2FA)?
+Desde tu perfil, selecciona "Seguridad" y luego "Activar 2FA". Puedes usar una aplicación autenticadora (Google Authenticator, Authy) o recibir un SMS en tu número registrado. Una vez activado, necesitarás el código de verificación en cada inicio de sesión desde un dispositivo nuevo.
+
+=============================================================
+SECCIÓN 2: MATRÍCULA Y GESTIÓN DE CURSOS
+=============================================================
+
+¿Cuándo y cómo puedo matricularme en mis cursos?
+El período de matrícula se abre el primer lunes de cada semestre y dura dos semanas. Accede al módulo "Matrícula" desde el menú principal, selecciona los cursos disponibles según tu plan de estudios y confirma tu selección. Recibirás un comprobante por correo. Una vez cerrado el período, no se aceptan cambios sin autorización del director de programa.
+
+¿Puedo añadir o eliminar un curso después de matricularme?
+Sí, durante las primeras dos semanas del semestre puedes modificar tu matrícula sin penalización. Entre la tercera y cuarta semana, el retiro de un curso genera una nota de "Retiro Justificado" (RJ) en tu historial, que no afecta tu promedio. Después de la cuarta semana, el retiro requiere aprobación académica y puede registrarse como "Retiro No Justificado" (RNJ).
+
+¿Cuántos créditos puedo cursar por semestre?
+El mínimo es 12 créditos y el máximo es 22. Los estudiantes con promedio acumulado superior a 4.0 sobre 5.0 pueden solicitar una sobrecarga de hasta 24 créditos mediante formulario dirigido a la coordinación académica.
+
+¿Dónde encuentro el syllabus de cada curso?
+El syllabus está disponible en la sección "Materiales" dentro de cada curso matriculado. El docente debe publicarlo durante la primera semana del semestre. Si no está disponible, puedes solicitarlo directamente al docente o reportarlo a tu coordinación.
+
+¿Cómo sé si hay cupos disponibles en un curso?
+En el módulo de matrícula, cada curso muestra en tiempo real el número de cupos disponibles. Los cupos se asignan por orden de llegada. Si un curso está lleno, puedes inscribirte en lista de espera; serás notificado automáticamente si se libera un cupo.
+
+=============================================================
+SECCIÓN 3: PAGOS Y FINANZAS
+=============================================================
+
+¿Qué métodos de pago acepta UniDigital?
+Aceptamos tarjetas de crédito y débito (Visa, Mastercard, American Express), transferencia bancaria, PSE y pago en efectivo en puntos aliados. Los pagos internacionales pueden realizarse mediante tarjeta de crédito o transferencia SWIFT. No se aceptan pagos en criptomonedas.
+
+¿Cómo descargo mi factura o recibo de pago?
+Ingresa al módulo "Finanzas" en tu portal estudiantil, selecciona el período correspondiente y haz clic en "Descargar factura". Las facturas están disponibles en formato PDF dentro de las 48 horas siguientes al pago. Para facturas electrónicas con validez tributaria, debes tener registrado tu número de identificación fiscal en tu perfil.
+
+¿Qué pasa si pago después de la fecha límite?
+Los pagos realizados después de la fecha límite generan un recargo del 2% mensual sobre el saldo pendiente. Tras 30 días de mora, el acceso a la plataforma académica puede ser restringido hasta regularizar el pago. Para casos de dificultad financiera, la institución ofrece planes de pago con el área de tesorería.
+
+¿Cómo solicito una beca o descuento?
+Las becas se solicitan a través del módulo "Bienestar Estudiantil" en la sección "Becas y Financiamiento". Debes adjuntar los documentos requeridos (certificado de ingresos, carta de motivación, historial académico) antes de la fecha límite publicada en el calendario institucional. Los resultados se notifican por correo en un plazo de 15 días hábiles.
+
+¿Puedo obtener un reembolso si me retiro de la institución?
+Los reembolsos aplican únicamente si el retiro se formaliza antes del décimo día hábil del semestre. El porcentaje reembolsable varía según la fecha: 100% antes del inicio, 75% en la primera semana, 50% en la segunda semana y 0% a partir de la tercera semana. El trámite debe iniciarse en la oficina de registro y finanzas.
+
+=============================================================
+SECCIÓN 4: EVALUACIONES Y CALIFICACIONES
+=============================================================
+
+¿Cómo funciona el sistema de calificaciones?
+La escala de calificación es de 0.0 a 5.0. La nota mínima aprobatoria por curso es 3.0. La nota final se calcula según los porcentajes definidos en el syllabus de cada curso (parciales, talleres, proyecto final, etc.). El promedio semestral y acumulado se actualiza automáticamente al cierre de cada período.
+
+¿Dónde veo mis notas?
+Tus notas se publican en el módulo "Calificaciones" de cada curso, en la sección "Mis Notas" del portal. Los docentes tienen un plazo de 72 horas tras la entrega de una actividad para registrar la calificación. Si supera ese plazo, puedes reportarlo a la coordinación académica.
+
+¿Cómo solicito revisión de una nota?
+Tienes un plazo de 5 días hábiles desde la publicación de la nota para solicitar revisión. Ingresa al módulo "Evaluaciones", selecciona la actividad y haz clic en "Solicitar revisión", describiendo tu argumento. El docente debe responder en 3 días hábiles. Si no estás conforme con la respuesta, puedes escalar al comité académico.
+
+¿Qué ocurre si repruebo un curso?
+Si repruebas un curso obligatorio, deberás repetirlo el próximo semestre en que esté disponible. Ambas calificaciones quedan en tu historial, pero solo la última cuenta para el promedio. Si repruebas el mismo curso dos veces, deberás solicitar un aval académico especial para cursarlo por tercera vez.
+
+¿Cómo se calcula el promedio para grado de honor?
+Se otorga mención de honor a los egresados con promedio acumulado igual o superior a 4.5, sin ningún curso reprobado durante su carrera y sin sanciones disciplinarias. La mención se registra en el diploma y en el certificado de notas oficial.
+
+=============================================================
+SECCIÓN 5: SOPORTE TÉCNICO
+=============================================================
+
+¿Cómo contacto al soporte técnico?
+Puedes contactar al equipo de soporte a través del chat en vivo disponible de lunes a viernes de 7:00 a 22:00 y sábados de 8:00 a 14:00. También puedes enviar un ticket desde el módulo "Ayuda" o escribir a soporte@unidigital.edu. El tiempo promedio de respuesta es de 4 horas en días hábiles.
+
+¿Qué hago si la plataforma no carga correctamente?
+Primero, borra el caché y las cookies de tu navegador (Ctrl+Shift+Delete en la mayoría de navegadores). Luego intenta acceder desde una ventana de incógnito. Si el problema persiste, prueba desde otro navegador o dispositivo. Consulta la página de estado del sistema en status.unidigital.edu para verificar si hay mantenimientos en curso.
+
+¿Puedo acceder a UniDigital desde la aplicación móvil?
+Sí. La app "UniDigital Mobile" está disponible para Android (versión 8.0 o superior) e iOS (versión 13 o superior). Permite consultar calificaciones, acceder a materiales, recibir notificaciones y participar en foros. Algunas funciones avanzadas, como presentar exámenes o subir archivos grandes, se recomiendan desde el navegador de escritorio.
+
+¿Qué hago si no puedo ingresar a un examen virtual a tiempo?
+Si experimentas problemas técnicos durante un examen programado, toma capturas de pantalla como evidencia, contacta al soporte técnico inmediatamente por chat y notifica al docente por correo. La institución tiene un protocolo de contingencia que permite reprogramar el examen si se comprueba falla técnica del sistema.
+
+=============================================================
+SECCIÓN 6: SEGURIDAD Y PRIVACIDAD
+=============================================================
+
+¿Cómo protege UniDigital mis datos personales?
+UniDigital cumple con la normativa vigente de protección de datos personales. Tus datos se almacenan en servidores cifrados con AES-256, ubicados en centros de datos certificados. No compartimos tu información con terceros sin tu consentimiento expreso, salvo requerimiento legal. Puedes consultar nuestra política de privacidad completa en el portal institucional.
+
+¿Puedo solicitar la eliminación de mis datos?
+Sí. Puedes ejercer tu derecho al olvido enviando una solicitud formal a privacidad@unidigital.edu con tu número de identificación y los datos que deseas eliminar. La institución tiene 15 días hábiles para responder. Ten en cuenta que algunos datos académicos deben conservarse por obligación legal durante un mínimo de 5 años.
+
+¿Qué información recopila la plataforma sobre mi actividad?
+La plataforma registra el tiempo de conexión, los recursos consultados, la participación en foros y los intentos de evaluación. Esta información se usa exclusivamente para fines académicos y de mejora del servicio, como detectar dificultades en el aprendizaje o mejorar la experiencia de usuario.
+
+=============================================================
+SECCIÓN 7: CERTIFICADOS Y DOCUMENTOS
+=============================================================
+
+¿Cómo solicito un certificado de estudios?
+Desde el módulo "Documentos", selecciona "Solicitar certificado" y elige el tipo: estudios, notas, paz y salvo o constancia de matrícula. Los certificados digitales con firma electrónica se generan en menos de 24 horas. Los certificados físicos con sello institucional toman entre 3 y 5 días hábiles y pueden ser enviados a domicilio con costo adicional.
+
+¿Los certificados digitales son válidos ante entidades externas?
+Sí. Nuestros certificados digitales incluyen un código QR y un sello de autenticidad verificable en línea en verificar.unidigital.edu. Son reconocidos por la mayoría de instituciones gubernamentales, empresas y universidades del país. Para usos internacionales, recomendamos solicitar el certificado con apostilla.
+
+¿Cómo solicito el diploma de grado?
+El diploma se genera automáticamente una vez que el comité de grado aprueba tu expediente y confirma el cumplimiento de todos los requisitos (créditos, paz y salvo financiero, entrega de trabajo de grado). Recibirás una notificación por correo con la fecha de ceremonia o la instrucción para retiro en ventanilla.

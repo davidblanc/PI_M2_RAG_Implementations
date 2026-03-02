@@ -1,0 +1,46 @@
+[
+  {
+    "user_question": "¿Cómo me registro en UniDigital por primera vez?",
+    "system_answer": "Para registrarte en UniDigital por primera vez, debes ingresar a portal.unidigital.edu y hacer clic en \"Nuevo usuario\". Necesitarás tu número de matrícula institucional, tu correo electrónico personal y un documento de identidad vigente. El proceso tarda menos de cinco minutos. Recibirás un correo de confirmación con un enlace válido por 24 horas para activar tu cuenta.",
+    "chunks_related": [
+      "PREGUNTAS FRECUENTES — PLATAFORMA UNIDIGITAL\nVersión 3.2 | Última actualización: febrero 2026\n\n=============================================================\nSECCIÓN 1: REGISTRO Y ACCESO A LA PLATAFORMA\n=============================================================\n\n¿Cómo me registro en UniDigital por primera vez?\nPara registrarte, ingresa a portal.unidigital.edu y haz clic en \"Nuevo usuario\". Necesitarás tu número de matrícula institucional, tu correo electrónico personal y un documento de identidad vigente.",
+      "El proceso tarda menos de cinco minutos. Recibirás un correo de confirmación con un enlace válido por 24 horas para activar tu cuenta.\n\n¿Qué hago si olvidé mi contraseña?\nEn la pantalla de inicio de sesión, selecciona \"¿Olvidaste tu contraseña?\". Ingresa tu correo registrado y recibirás un enlace de restablecimiento.",
+      "¿Puedo usar mi cuenta en varios dispositivos al mismo tiempo?\nSí. UniDigital permite hasta tres sesiones simultáneas en dispositivos distintos. Si superas ese límite, la sesión más antigua se cerrará automáticamente.",
+      "¿Qué navegadores son compatibles con la plataforma?\nLa plataforma es compatible con las dos últimas versiones de Google Chrome, Mozilla Firefox, Microsoft Edge y Safari.",
+      "¿Cómo activo la autenticación de dos factores (2FA)?\nEntra a Configuración de cuenta → Seguridad → Autenticación de dos factores y sigue el asistente."
+    ]
+  },
+  {
+    "user_question": "¿Qué hago si olvidé mi contraseña?",
+    "system_answer": "Si olvidaste tu contraseña, en la pantalla de inicio de sesión selecciona \"¿Olvidaste tu contraseña?\". Ingresa tu correo registrado y recibirás un enlace de restablecimiento. Ten en cuenta que el enlace expira en 30 minutos por razones de seguridad. Si no recibes el correo en 5 minutos, revisa tu carpeta de spam o contacta al soporte técnico.",
+    "chunks_related": [
+      "¿Qué hago si olvidé mi contraseña?\nEn la pantalla de inicio de sesión, selecciona \"¿Olvidaste tu contraseña?\". Ingresa tu correo registrado y recibirás un enlace de restablecimiento. El enlace expira en 30 minutos por razones de seguridad. Si no recibes el correo en 5 minutos, revisa tu carpeta de spam o contacta al soporte técnico.",
+      "¿Cómo me registro en UniDigital por primera vez?\nPara registrarte, ingresa a portal.unidigital.edu y haz clic en \"Nuevo usuario\". Necesitarás tu número de matrícula institucional, tu correo electrónico personal y un documento de identidad vigente.",
+      "¿Puedo usar mi cuenta en varios dispositivos al mismo tiempo?\nSí. UniDigital permite hasta tres sesiones simultáneas en dispositivos distintos.",
+      "¿Cómo activo la autenticación de dos factores (2FA)?\nEntra a Configuración de cuenta → Seguridad → Autenticación de dos factores y sigue el asistente.",
+      "¿Qué navegadores son compatibles con la plataforma?\nLa plataforma es compatible con las dos últimas versiones de Google Chrome, Mozilla Firefox, Microsoft Edge y Safari."
+    ]
+  },
+  {
+    "user_question": "¿Cuántos dispositivos puedo usar al mismo tiempo?",
+    "system_answer": "UniDigital permite hasta tres sesiones simultáneas en dispositivos distintos. Si superas ese límite, la sesión más antigua se cerrará automáticamente. Se recomienda cerrar sesión en dispositivos compartidos o públicos después de cada uso.",
+    "chunks_related": [
+      "¿Puedo usar mi cuenta en varios dispositivos al mismo tiempo?\nSí. UniDigital permite hasta tres sesiones simultáneas en dispositivos distintos. Si superas ese límite, la sesión más antigua se cerrará automáticamente. Se recomienda cerrar sesión en dispositivos compartidos o públicos después de cada uso.",
+      "¿Qué hago si olvidé mi contraseña?\nEn la pantalla de inicio de sesión, selecciona \"¿Olvidaste tu contraseña?\". Ingresa tu correo registrado y recibirás un enlace de restablecimiento.",
+      "¿Qué navegadores son compatibles con la plataforma?\nLa plataforma es compatible con las dos últimas versiones de Google Chrome, Mozilla Firefox, Microsoft Edge y Safari.",
+      "¿Cómo activo la autenticación de dos factores (2FA)?\nEntra a Configuración de cuenta → Seguridad → Autenticación de dos factores y sigue el asistente.",
+      "¿Cómo me registro en UniDigital por primera vez?\nPara registrarte, ingresa a portal.unidigital.edu y haz clic en \"Nuevo usuario\"."
+    ]
+  },
+  {
+    "user_question": "¿Cómo me registro en UniDigital?",
+    "system_answer": "Para registrarte en UniDigital, ingresa a portal.unidigital.edu y haz clic en \"Nuevo usuario\". Necesitarás tu número de matrícula institucional, tu correo electrónico personal y un documento de identidad vigente. El proceso tarda menos de cinco minutos y recibirás un correo de confirmación con un enlace válido por 24 horas para activar tu cuenta.",
+    "chunks_related": [
+      "PREGUNTAS FRECUENTES — PLATAFORMA UNIDIGITAL\nVersión 3.2 | Última actualización: febrero 2026\n\n=============================================================\nSECCIÓN 1: REGISTRO Y ACCESO A LA PLATAFORMA\n=============================================================\n\n¿Cómo me registro en UniDigital por primera vez?\nPara registrarte, ingresa a portal.unidigital.edu y haz clic en \"Nuevo usuario\". Neces",
+      "¿Cómo protege UniDigital mis datos personales?\nUniDigital cumple con la normativa vigente de protección de datos personales. Tus datos se almacenan en servidores cifrados con AES-256, ubicados en centros de datos certificados. No compartimos tu información con terceros sin tu consentimiento expreso, salvo requerimiento legal. Puedes consultar nuestra política de privacidad completa en el portal",
+      "==============================\nSECCIÓN 3: PAGOS Y FINANZAS\n=============================================================\n\n¿Qué métodos de pago acepta UniDigital?\nAceptamos tarjetas de crédito y débito (Visa, Mastercard, American Express), transferencia bancaria, PSE y pago en efectivo en puntos aliados. Los pagos internacionales pueden realizarse mediante tarjeta de crédito o transferencia SWIFT.",
+      "nidigital.edu y haz clic en \"Nuevo usuario\". Necesitarás tu número de matrícula institucional, tu correo electrónico personal y un documento de identidad vigente. El proceso tarda menos de cinco minutos. Recibirás un correo de confirmación con un enlace válido por 24 horas para activar tu cuenta.\n\n¿Qué hago si olvidé mi contraseña?\nEn la pantalla de inicio de sesión, selecciona \"¿Olvidaste tu cont",
+      "e inicio de sesión, selecciona \"¿Olvidaste tu contraseña?\". Ingresa tu correo registrado y recibirás un enlace de restablecimiento. El enlace expira en 30 minutos por razones de seguridad. Si no recibes el correo en 5 minutos, revisa tu carpeta de spam o contacta al soporte técnico.\n\n¿Puedo usar mi cuenta en varios dispositivos al mismo tiempo?\nSí. UniDigital permite hasta tres sesiones simultánea"
+    ]
+  }
+]
